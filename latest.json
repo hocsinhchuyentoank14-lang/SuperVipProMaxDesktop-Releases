@@ -1,0 +1,21 @@
+{
+    "schemaVersion":  1,
+    "channel":  "stable-debug",
+    "releaseTag":  "v1.15.0-ext-ui.27",
+    "publishedAt":  "2026-12-20T04:40:51Z",
+    "releaseNotesUrl":  "https://github.com/hocsinhchuyentoank14-lang/SuperVipProMaxDesktop-Releases/releases/tag/v1.15.0-ext-ui.27",
+    "changelog":  [
+                      "Hoàn thiện cơ chế tự động cập nhật OTA từ GitHub Releases (kênh công khai latest.json + fallback API + xác thực SHA-256)",
+                      "Tạo script build cục bộ và phát hành trực tiếp lên GitHub Releases (scripts/publish-local-release.ps1)",
+                      "Thông báo bản quyền lần đầu sau cài đặt (ColorOS 17 Sáng/Tối, song ngữ VI/EN) tự động vào Desktop và mở trang Facebook tác giả dạng cửa sổ Freeform",
+                      "Giao diện Cài đặt ColorOS 17, tên ứng dụng Siêu Cấp Tablet / SuperDexTablet, biểu tượng mới và thanh tiêu đề tự đổi màu Soft Macro Linear 16 vùng"
+                  ],
+    "android":  {
+                    "versionName":  "1.15.0-ext-ui.27",
+                    "versionCode":  11527,
+                    "minSupportedVersionCode":  1,
+                    "apkUrl":  "https://github.com/hocsinhchuyentoank14-lang/SuperVipProMaxDesktop-Releases/releases/download/v1.15.0-ext-ui.27/SuperVipProMaxDesktop-v1.15.0-ext-ui.27-debug.apk",
+                    "sha256":  "e527cf855d40d03a3222750db49cf14d36e4921f89bb7abbc749b241a141250c",
+                    "sizeBytes":  79251816
+                }
+}
