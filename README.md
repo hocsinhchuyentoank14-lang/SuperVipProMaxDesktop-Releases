@@ -8,6 +8,8 @@
 **Chế độ Desktop Liquid Glass 120Hz & Linux Core không cần Root — Độc quyền cho OPPO Pad 4 Pro (`OPD2409`)**  
 **专为 OPPO Pad 4 Pro（`OPD2409`）打造的 120Hz 液态玻璃桌面模式与免 Root Linux 双系统**
 
+[![Website](https://img.shields.io/badge/Website-sieucaptablet.pages.dev-2563EB?style=for-the-badge)](https://sieucaptablet.pages.dev)
+[![Siêu Cấp Soft](https://img.shields.io/badge/Ecosystem-Si%C3%AAu%20C%E1%BA%A5p%20Soft-EAB308?style=for-the-badge)](https://sieucapsoft.pages.dev)
 [![Device](https://img.shields.io/badge/Device-OPPO%20Pad%204%20Pro%20(OPD2409)-16A34A?style=for-the-badge)](https://github.com/hocsinhchuyentoank14-lang/SuperVipProMaxDesktop-Releases/releases)
 [![Android](https://img.shields.io/badge/Android-15--17%20%7C%20ColorOS-2563EB?style=for-the-badge)](https://github.com/hocsinhchuyentoank14-lang/SuperVipProMaxDesktop-Releases/releases)
 [![UI](https://img.shields.io/badge/UI-Liquid%20Glass%20120Hz-7C3AED?style=for-the-badge)](#visual-showcase)
@@ -18,7 +20,7 @@
 
 <br/>
 
-**[🇺🇸 English](#-english)** &nbsp;•&nbsp; **[🇻🇳 Tiếng Việt](#-tiếng-việt)** &nbsp;•&nbsp; **[🇨🇳 中文 (简体)](#-中文-简体)** &nbsp;•&nbsp; **[⬇️ Download Releases](https://github.com/hocsinhchuyentoank14-lang/SuperVipProMaxDesktop-Releases/releases)** &nbsp;•&nbsp; **[👤 Author Facebook](https://www.facebook.com/SuperVjpProMaxUltraPlusHighQualityVN)**
+**[🌐 Official Website](https://sieucaptablet.pages.dev)** &nbsp;•&nbsp; **[🇺🇸 English](#-english)** &nbsp;•&nbsp; **[🇻🇳 Tiếng Việt](#-tiếng-việt)** &nbsp;•&nbsp; **[🇨🇳 中文 (简体)](#-中文-简体)** &nbsp;•&nbsp; **[⬇️ Download Releases](https://github.com/hocsinhchuyentoank14-lang/SuperVipProMaxDesktop-Releases/releases)** &nbsp;•&nbsp; **[👤 Author Facebook](https://www.facebook.com/SuperVjpProMaxUltraPlusHighQualityVN)**
 
 <br/>
 
@@ -135,6 +137,7 @@
 | **GitHub Releases API** | `https://api.github.com/repos/hocsinhchuyentoank14-lang/SuperVipProMaxDesktop-Releases/releases/latest` |
 
 ### Requirements & Copyright
+- **Official Website:** [sieucaptablet.pages.dev](https://sieucaptablet.pages.dev) • [Siêu Cấp Soft Ecosystem](https://sieucapsoft.pages.dev)
 - **Exclusive Hardware:** **OPPO Pad 4 Pro (`OPD2409` / `OP615CL1`)** only. Other devices are intentionally locked out for stability and exclusivity.
 - **OS:** Android 15–17 (ColorOS), optional Root (Magisk / KernelSU / APatch) or Wireless ADB.
 - **Author & License:** Developed by **[SuperVjpProMax](https://www.facebook.com/SuperVjpProMaxUltraPlusHighQualityVN)**. All rights reserved. Unauthorized commercial resale, tampering, or redistribution is strictly prohibited.
@@ -238,6 +241,7 @@
 4. Các bản cập nhật tiếp theo tự động kiểm tra và cài đè ngay trong **Cài đặt → Hệ thống & Giới thiệu → Cập nhật ứng dụng (OTA)**.
 
 ### Yêu cầu & Bản quyền
+- **Trang chủ chính thức:** [sieucaptablet.pages.dev](https://sieucaptablet.pages.dev) • [Hệ sinh thái Siêu Cấp Soft](https://sieucapsoft.pages.dev)
 - **Thiết bị hỗ trợ độc quyền:** **OPPO Pad 4 Pro (`OPD2409` / `OP615CL1`)**. Các thiết bị khác sẽ bị khóa để đảm bảo tính ổn định và bản quyền.
 - **Tác giả phát triển:** **[SuperVjpProMax](https://www.facebook.com/SuperVjpProMaxUltraPlusHighQualityVN)**. Nghiêm cấm mua bán thương mại, chỉnh sửa hoặc tái phân phối trái phép.
 
