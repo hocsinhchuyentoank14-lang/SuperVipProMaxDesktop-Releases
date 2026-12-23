@@ -1,21 +1,21 @@
 {
     "schemaVersion":  1,
     "channel":  "stable-debug",
-    "releaseTag":  "v1.15.0-ext-ui.27",
-    "publishedAt":  "2026-12-20T04:40:51Z",
-    "releaseNotesUrl":  "https://github.com/hocsinhchuyentoank14-lang/SuperVipProMaxDesktop-Releases/releases/tag/v1.15.0-ext-ui.27",
+    "releaseTag":  "v1.15.0-ext-ui.28",
+    "publishedAt":  "2026-12-23T10:44:29Z",
+    "releaseNotesUrl":  "https://github.com/hocsinhchuyentoank14-lang/SuperVipProMaxDesktop-Releases/releases/tag/v1.15.0-ext-ui.28",
     "changelog":  [
-                      "Hoàn thiện cơ chế tự động cập nhật OTA từ GitHub Releases (kênh công khai latest.json + fallback API + xác thực SHA-256)",
-                      "Tạo script build cục bộ và phát hành trực tiếp lên GitHub Releases (scripts/publish-local-release.ps1)",
-                      "Thông báo bản quyền lần đầu sau cài đặt (ColorOS 17 Sáng/Tối, song ngữ VI/EN) tự động vào Desktop và mở trang Facebook tác giả dạng cửa sổ Freeform",
-                      "Giao diện Cài đặt ColorOS 17, tên ứng dụng Siêu Cấp Tablet / SuperDexTablet, biểu tượng mới và thanh tiêu đề tự đổi màu Soft Macro Linear 16 vùng"
+                      "Sửa triệt để lỗi không bấm được trang web khi dùng chuột trên các trình duyệt nhân Chromium/Blink (Chrome, Samsung Internet, Cốc Cốc, OPPO Browser, WebView...) bằng cách truyền đủ ACTION_BUTTON_PRESS / ACTION_BUTTON_RELEASE kèm actionButton qua svpm_daemon trên cả màn hình chính lẫn màn hình rời",
+                      "Sửa lỗi cài đặt file APK từ My Files bị nháy loạn và biến mất hộp thoại cài đặt (ApkInstallerWindowPolicy + giữ hộp thoại ổn định trong cửa sổ Freeform)",
+                      "Tối ưu mượt animation mở/đóng 120Hz cho Start Menu, Bảng điều khiển nhanh, Thông báo và Lịch; giảm khựng khi mở popup",
+                      "Tự động ẩn cửa sổ ứng dụng O+ Connect khi kết nối máy tính để không che màn hình Desktop"
                   ],
     "android":  {
-                    "versionName":  "1.15.0-ext-ui.27",
-                    "versionCode":  11527,
+                    "versionName":  "1.15.0-ext-ui.28",
+                    "versionCode":  11528,
                     "minSupportedVersionCode":  1,
-                    "apkUrl":  "https://github.com/hocsinhchuyentoank14-lang/SuperVipProMaxDesktop-Releases/releases/download/v1.15.0-ext-ui.27/SuperVipProMaxDesktop-v1.15.0-ext-ui.27-debug.apk",
-                    "sha256":  "e527cf855d40d03a3222750db49cf14d36e4921f89bb7abbc749b241a141250c",
-                    "sizeBytes":  79251816
+                    "apkUrl":  "https://github.com/hocsinhchuyentoank14-lang/SuperVipProMaxDesktop-Releases/releases/download/v1.15.0-ext-ui.28/SuperVipProMaxDesktop-v1.15.0-ext-ui.28-debug.apk",
+                    "sha256":  "37857125b0563c2525b025ba8ca897748639b317d79b3dc7214ecfef86c5590c",
+                    "sizeBytes":  79386864
                 }
 }
